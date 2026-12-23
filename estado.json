@@ -26,9 +26,9 @@
   "fora_desde": null
  },
  "servidor": {
-  "avisado_em": 1797990928.2350252,
+  "avisado_em": null,
   "cert_avisado": null,
-  "falhas": 2,
-  "fora_desde": 1797976364.7417815
+  "falhas": 0,
+  "fora_desde": null
  }
 }
