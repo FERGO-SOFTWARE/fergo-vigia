@@ -1,6 +1,6 @@
 {
- "_cert_dia": "2026-12-27",
- "_dia": "2026-12-27",
+ "_cert_dia": "2026-12-28",
+ "_dia": "2026-12-28",
  "amelie": {
   "avisado_em": null,
   "cert_avisado": null,
@@ -26,9 +26,9 @@
   "fora_desde": null
  },
  "servidor": {
-  "avisado_em": 1798398070.441762,
+  "avisado_em": 1798424910.557306,
   "cert_avisado": null,
-  "falhas": 3,
+  "falhas": 4,
   "fora_desde": 1798381511.4567206
  }
 }
